@@ -1,0 +1,307 @@
+@ w03d1
+# There is y there are: tu casa
+> Decir qué hay en tu casa.
+## Hay, en singular y en plural | En español «hay» no cambia. En inglés sí: there is con una sola cosa y there are con dos o más. There is se contrae: there's.
+- There is a table in the kitchen. = Hay una mesa en la cocina.
+- There are two bedrooms. = Hay dos dormitorios.
+- There's a window in the bathroom. = Hay una ventana en el baño.
+## No uses have para decir «hay» | «En mi casa hay tres cuartos» no se dice con have. Se dice there are three bedrooms in my house.
+- There are three bedrooms in my house. = En mi casa hay tres cuartos.
+- There is a garden. = Hay un jardín.
+- My house has a garden. = Mi casa tiene un jardín.
+## Dónde está cada cosa | In es dentro de, on es sobre y under es debajo de.
+- The keys are on the table. = Las llaves están sobre la mesa.
+- The cat is under the bed. = El gato está debajo de la cama.
+- The milk is in the fridge. = La leche está en la refrigeradora.
+V kitchen = cocina = There is a table in the kitchen.
+V bedroom = dormitorio = There are two bedrooms.
+V bathroom = baño = The bathroom is small.
+V living room = sala = There's a sofa in the living room.
+V table = mesa = The keys are on the table.
+V chair = silla = There are four chairs.
+V bed = cama = The cat is under the bed.
+V window = ventana = There's a window in the bathroom.
+C There ___ two bathrooms. [is|are|have]2 Dos cosas: there are.
+C There ___ a sofa in the living room. [is|are|has]1 Una cosa: there is.
+C ___ three chairs in the kitchen. [There is|Have|There are]3 Tres cosas: there are.
+C The keys are ___ the table. [on|under of|in the]1 Sobre la mesa: on.
+F There ___ a window in the bathroom. [is] Una ventana: is.
+F There ___ four beds in the house. [are] Cuatro camas: are.
+F The milk is ___ the fridge. (dentro) [in] Dentro de: in.
+O There is a table in the kitchen. :: There is más la cosa y el lugar.
+T Hay dos dormitorios. [There are two bedrooms.] Plural: there are.
+T El gato está debajo de la cama. [The cat is under the bed.] Debajo de: under.
+D There are two bedrooms.
+D There is a table in the kitchen.
+D The keys are on the table.
+D The cat is under the bed.
+P I live in a small apartment in Arequipa. There are two bedrooms and one bathroom. The kitchen is small, but there is a big window. In the living room there is a sofa and there are two chairs. My favorite place is my bedroom. There is a desk under the window and I study there at night.
+Q How many bedrooms are there? [One.|Two.|Three.]2
+Q What is in the living room? [A sofa and two chairs.|A bed and a desk.|A table and four chairs.]1
+Q Where does she study? [In the kitchen.|In the living room.|In the bedroom.]3
+W 30 :: Describe tu casa en 5 o 6 oraciones con there is y there are: cuántos cuartos hay, qué hay en la sala y qué hay en tu dormitorio. :: I live in an apartment. There are three bedrooms and two bathrooms. There is a big sofa in the living room. In my bedroom there is a bed and a small table. There are two windows. My kitchen is small.
+S There are two bedrooms in my house.
+S There is a table in the kitchen.
+S The keys are on the table.
+
+@ w03d2
+# ¿Hay…? No hay…
+> Preguntar si hay algo y decir que no hay.
+## Negativos | There isn't con una cosa y there aren't con varias. En plural se usa any, que en español no se traduce.
+- There isn't a garden. = No hay jardín.
+- There aren't any chairs. = No hay sillas.
+- There isn't an elevator. = No hay ascensor.
+## Preguntas | Is y are pasan adelante. En plural también se usa any.
+- Is there a bank near here? = ¿Hay un banco cerca de aquí?
+- Are there any shops? = ¿Hay tiendas?
+- Is there a bathroom here? = ¿Hay un baño aquí?
+## Respuestas cortas | Se responde con there. En la afirmativa no se contrae.
+- Yes, there is. = Sí, hay.
+- No, there isn't. = No, no hay.
+- Yes, there are. No, there aren't. = Sí, hay. No, no hay.
+V shop = tienda = Are there any shops?
+V garden = jardín = There isn't a garden.
+V elevator = ascensor = Is there an elevator?
+V floor = piso = My apartment is on the second floor.
+V building = edificio = There are ten floors in the building.
+V near = cerca de = Is there a bank near here?
+V parking = estacionamiento = There isn't any parking.
+V rent = alquiler; alquilar = The rent is expensive.
+C ___ a bathroom on this floor? [Are there|Is there|There is]2 Una cosa, pregunta: Is there.
+C There ___ any chairs. [isn't|don't|aren't]3 Plural negativo: aren't.
+C Are there ___ shops near here? [any|a|an]1 En preguntas en plural: any.
+C Is there an elevator? — No, ___. [there isn't|it isn't|there is]1 Se responde con there.
+F There ___ a garden. (negativo) [isn't|is not] Una cosa: there isn't.
+F ___ there any windows? [Are] Plural: Are there.
+F Are there two bathrooms? — Yes, there ___. [are] Se repite are.
+O Is there a bank near here? :: Is there, la cosa y el lugar.
+T No hay ascensor. [There isn't an elevator.|There is no elevator.|There isn't a lift.] Negativo con una cosa.
+T ¿Hay tiendas cerca de aquí? [Are there any shops near here?|Are there shops near here?|Are there any stores near here?] Plural: Are there any.
+D Is there a bank near here?
+D There aren't any chairs.
+D Is there an elevator in the building?
+D There isn't a garden.
+P A: Good morning. I'd like some information about the apartment. How many bedrooms are there? B: There are two bedrooms and one bathroom. A: Is there an elevator? B: No, there isn't, but it is on the second floor. A: Is there any parking? B: Yes, there is, for one car. A: Are there any shops near the building? B: Yes, there are. There is a big market in the next street.
+Q How many bathrooms are there? [One.|Two.|Three.]1
+Q Is there an elevator? [Yes, there is.|Yes, two.|No, there isn't.]3
+Q What is in the next street? [A bank.|A market.|A park.]2
+W 35 :: Vas a alquilar un departamento. Escribe 5 preguntas para el dueño con Is there y Are there, y 2 oraciones sobre lo que no hay en tu casa actual. :: Is there an elevator? Are there two bathrooms? Is there any parking? Are there any shops near the building? Is there a big kitchen? In my house there isn't a garden. There aren't any big windows.
+S Is there a bank near here?
+S There aren't any chairs.
+S Are there any shops near the building?
+
+@ w03d3
+# Contables e incontables: a, an, some, any
+> Usar bien a, an, some y any con comida y bebida.
+## Lo que se cuenta y lo que no | Una manzana, dos manzanas: apple es contable. Arroz, leche, agua o pan son incontables en inglés: no llevan a ni plural.
+- I have an apple. = Tengo una manzana.
+- I have some rice. = Tengo arroz.
+- There is some milk. = Hay leche.
+## Some y any | Some va en oraciones afirmativas. Any va en negativas y en preguntas. Sirven para plurales y para incontables.
+- There are some eggs. = Hay huevos.
+- There isn't any sugar. = No hay azúcar.
+- Is there any coffee? = ¿Hay café?
+## Incontables con is | Aunque haya mucho, lo incontable va en singular: there is, no there are.
+- There is some bread on the table. = Hay pan en la mesa.
+- The water is cold. = El agua está fría.
+- Would you like some tea? = ¿Quieres té?
+V bread = pan = There is some bread.
+V rice = arroz = We eat rice every day.
+V milk = leche = There isn't any milk.
+V egg = huevo = There are some eggs.
+V sugar = azúcar = I don't have any sugar.
+V water = agua = I drink water with lunch.
+V apple = manzana = I have an apple.
+V cheese = queso = I'd like some cheese.
+C There isn't ___ milk in the fridge. [some|any|a]2 Negativo: any.
+C I have ___ apple in my bag. [an|a|some]1 Una sola y empieza con vocal: an.
+C There ___ some rice in the kitchen. [are|is|have]2 Rice es incontable: is.
+C We have ___ eggs. [a|any|some]3 Afirmativo y plural: some.
+F Is there ___ coffee? [any] Pregunta: any.
+F There ___ some eggs in the fridge. [are] Eggs es plural: are.
+F I'd like ___ bread, please. [some] Al pedir algo: some.
+O There isn't any sugar. :: Negativo con any.
+T Hay leche en la refrigeradora. [There is some milk in the fridge.|There is milk in the fridge.] Milk es incontable: is.
+T No tenemos huevos. [We don't have any eggs.|We don't have eggs.] Negativo: any.
+D There isn't any milk in the fridge.
+D I have an apple and some bread.
+D Is there any coffee?
+D There are some eggs on the table.
+P A: I want to make a cake. Is there any milk? B: Yes, there is some milk in the fridge. A: Are there any eggs? B: Yes, there are six eggs. A: Good. Is there any sugar? B: No, there isn't any sugar, and there isn't any butter. A: OK, let's go to the shop. We need some apples too.
+Q How many eggs are there? [Four.|Five.|Six.]3
+Q What is there in the fridge? [Milk.|Sugar.|Butter.]1
+Q What do they need? [Milk and eggs.|Sugar, butter and apples.|Bread and cheese.]2
+W 30 :: Mira tu cocina y escribe 6 oraciones: tres cosas que hay (con some o un número) y tres que no hay (con any). :: There is some rice in my kitchen. There are six eggs in the fridge. There is some bread on the table. There isn't any milk. There aren't any apples. There isn't any cheese.
+S There isn't any milk in the fridge.
+S I have an apple and some bread.
+S Is there any coffee?
+
+@ w03d4
+# Comida, bebida y cantidades
+> Pedir comida y decir cantidades con recipientes.
+## Contar lo incontable | Para contar café, agua o arroz se usa un recipiente o una medida más of: a cup of, a glass of, a bottle of, a kilo of.
+- I'd like a cup of coffee. = Quisiera una taza de café.
+- A bottle of water, please. = Una botella de agua, por favor.
+- We need two kilos of rice. = Necesitamos dos kilos de arroz.
+## Pedir con cortesía | I'd like es la forma cortés de I want. Es la contracción de I would like.
+- I'd like the chicken, please. = Quisiera el pollo, por favor.
+- Would you like some water? = ¿Quiere agua?
+- Can I have the bill, please? = ¿Me trae la cuenta, por favor?
+## Like y would like | I like coffee habla de tus gustos. I'd like a coffee es un pedido para ahora.
+- I like fish. = Me gusta el pescado.
+- I'd like the fish. = Quisiera el pescado.
+V chicken = pollo = I'd like the chicken.
+V fish = pescado = I like fish.
+V juice = jugo = A glass of orange juice, please.
+V a cup of = una taza de = I'd like a cup of tea.
+V a glass of = un vaso de = Would you like a glass of water?
+V a bottle of = una botella de = We need a bottle of oil.
+V bill = cuenta = Can I have the bill, please?
+V hungry = con hambre = I am very hungry.
+C I'd like a ___ of coffee. [kilo|cup|chair]2 El café va en taza: cup.
+C We need two ___ of rice. [kilos|kilo|glass]1 Dos: kilos.
+C ___ you like some tea? [Do|Are|Would]3 Para ofrecer: Would you like.
+C I'd like ___ soup, please. [some|any|a]1 Al pedir algo incontable: some.
+F A bottle ___ water, please. [of] Siempre con of.
+F I ___ hungry. [am] Tener hambre va con to be.
+F Can I ___ the bill, please? [have] La frase fija es Can I have.
+O I'd like a glass of juice. :: I'd like más la cantidad con of.
+T Una botella de agua, por favor. [A bottle of water, please.] Recipiente más of.
+T Me gusta el pescado. [I like fish.] Un gusto general va sin the.
+D I'd like a cup of coffee, please.
+D Would you like some water?
+D We need two kilos of rice.
+D Can I have the bill, please?
+P A: Good evening. Are you ready to order? B: Yes, please. I'd like the chicken with rice. A: Would you like a salad? B: No, thank you. A: And to drink? B: A glass of orange juice, please. A: Anything else? B: Yes, a bottle of water for my wife. She isn't hungry. A: Of course.
+Q What does the man order? [Fish and salad.|Chicken with rice.|Soup.]2
+Q What does he drink? [Water.|Coffee.|Orange juice.]3
+Q Is his wife hungry? [No, she isn't.|Yes, she is.|Yes, very.]1
+W 35 :: Escribe un diálogo corto en un restaurante entre un mozo y tú, de 6 a 8 líneas. Pide un plato, una bebida y la cuenta con I'd like y Can I have. :: Good evening. I'd like the fish, please. Would you like some salad? Yes, please. And to drink? A glass of juice and a bottle of water, please. Is there any dessert? Yes, there is some cake. Can I have the bill, please?
+S I'd like a cup of coffee, please.
+S Would you like some water?
+S Can I have the bill, please?
+
+@ w03d5
+# Tu barrio
+> Describir tu barrio y decir dónde está cada lugar.
+## Ubicar lugares | Next to es al lado de, opposite es frente a, between es entre dos cosas y near es cerca de.
+- The bank is next to the park. = El banco está al lado del parque.
+- The school is opposite the church. = El colegio está frente a la iglesia.
+- The pharmacy is between the bank and the hotel. = La farmacia está entre el banco y el hotel.
+## There is o it is | Con there is presentas algo nuevo. Con it is das más datos de eso mismo.
+- There is a park near my house. It is very big. = Hay un parque cerca de mi casa. Es muy grande.
+- There are two cafés. They are new. = Hay dos cafés. Son nuevos.
+## A lot of | A lot of significa «muchos» o «mucho», y sirve para contables e incontables.
+- There are a lot of shops. = Hay muchas tiendas.
+- There is a lot of noise. = Hay mucho ruido.
+V neighborhood = barrio = My neighborhood is quiet.
+V street = calle = There are a lot of cars in my street.
+V park = parque = There's a park near my house.
+V pharmacy = farmacia = Is there a pharmacy near here?
+V next to = al lado de = The bank is next to the hotel.
+V opposite = frente a = The school is opposite the park.
+V between = entre = It's between the bank and the shop.
+V quiet = tranquilo = My street is quiet at night.
+C The bank is next ___ the park. [of|to|at]2 La frase es next to.
+C The café is ___ the bank and the hotel. [between|opposite|next]1 Entre dos cosas: between.
+C There is a park. ___ is very big. [There|He|It]3 Más datos de lo mismo: it is.
+C There are a lot ___ shops. [of|to|the]1 A lot of.
+F The school is ___ the church. (frente a) [opposite] Frente a: opposite.
+F ___ there a pharmacy near here? [Is] Una cosa: Is there.
+F There ___ a lot of cars in my street. [are] Cars es plural: are.
+O There is a park near my house. :: There is, la cosa y el lugar.
+T Mi barrio es tranquilo. [My neighborhood is quiet.|My neighbourhood is quiet.] To be más adjetivo.
+T La farmacia está al lado del banco. [The pharmacy is next to the bank.] Al lado de: next to.
+D There is a park near my house.
+D The bank is next to the hotel.
+D There are a lot of shops in my street.
+D The school is opposite the church.
+P I live in a quiet neighborhood. There is a small park opposite my house and there are a lot of trees. The market is next to the bus station. There is a pharmacy between the bank and a café. There aren't any big shops, but there are two good restaurants. I like my neighborhood because it is clean and the people are friendly.
+Q What is opposite the house? [A bank.|A café.|A park.]3
+Q Where is the market? [Next to the bus station.|Near the pharmacy.|Opposite the bank.]1
+Q What isn't there in the neighborhood? [Restaurants.|Big shops.|Trees.]2
+W 50 :: Describe tu casa y tu barrio en 8 oraciones: qué hay, qué no hay, dónde están dos lugares y por qué te gusta o no te gusta. :: I live in a small house. There are two bedrooms and there is a nice kitchen. My neighborhood is quiet. There is a park near my house. The pharmacy is next to the bank. There are a lot of restaurants, but there isn't a cinema. There aren't any big shops. I like my neighborhood because the people are friendly.
+S There is a park near my house.
+S The pharmacy is between the bank and the hotel.
+S I like my neighborhood because it is quiet.
+
+@ w03d6
+# Práctica integrada: un departamento en alquiler
+> Leer un aviso y un mensaje, entender los detalles y describir un lugar por escrito.
+## Lee con una pregunta en mente | Lee primero las preguntas y después el texto. Así sabes qué dato buscas y no te detienes en cada palabra nueva.
+R A new apartment :: Dear Rosa, I have a new apartment! It is in a quiet street near the city center. It is on the third floor and there isn't an elevator, but that is not a problem for me. There are two bedrooms, so there is a room for you. The kitchen is small, but there is a big table in the living room and I usually have breakfast there. There aren't any plants in the apartment because I don't have time for them. The neighborhood is great. There is a market opposite the building and there are some cafés in the next street. There is one problem: there is a lot of noise on Saturdays because there is a restaurant next to my building. Come and visit me! Love, Marta
+K Where is the apartment? [Near the city center.|Near the beach.|Next to a park.]1
+K Where does Marta have breakfast? [In the kitchen.|In a café.|In the living room.]3
+K What is opposite the building? [A restaurant.|A market.|A café.]2
+K What is the problem? [The noise on Saturdays.|The small bedroom.|The rent.]1
+V city center = centro de la ciudad = I live near the city center.
+V noise = ruido = There is a lot of noise.
+V plant = planta = There aren't any plants.
+V problem = problema = There is one problem.
+V visit = visitar = Come and visit me.
+V great = genial, muy bueno = The neighborhood is great.
+C There ___ an elevator in the building. [isn't|aren't|don't]1 Una cosa, negativo: isn't.
+C There are ___ cafés in the next street. [any|a|some]3 Afirmativo plural: some.
+C There is a lot of ___ on Saturdays. [noises|noise|a noise]2 Noise aquí es incontable.
+F There ___ two bedrooms. [are] Plural: are.
+F There aren't ___ plants. [any] Negativo: any.
+F The market is ___ the building. (frente a) [opposite] Frente a: opposite.
+O There is a big table in the living room. :: There is, la cosa y el lugar.
+T Hay un restaurante al lado de mi edificio. [There is a restaurant next to my building.] There is y next to.
+D There are two bedrooms in the apartment.
+D There isn't an elevator.
+D There is a lot of noise on Saturdays.
+D The market is opposite the building.
+P Apartment for rent in Miraflores. There are three bedrooms and two bathrooms. There is a large kitchen with a new fridge. The building has an elevator and there is parking for one car. There are some shops and a supermarket near the building. There isn't a garden, but there is a park in the next street. Pets are not allowed.
+Q How many bedrooms are there? [Two.|Three.|One.]2
+Q What is there in the next street? [A park.|A garden.|A school.]1
+Q What is not allowed? [Cars.|Children.|Pets.]3
+W 60 :: Escríbele un mensaje a un amigo que quiere visitarte. Describe tu casa, tu barrio y qué hay para hacer cerca. Usa there is, there are, some, any y dos expresiones de lugar. :: Hi Pablo! I'm happy that you want to visit me. I live in a house near the beach. There are three bedrooms, so there is a room for you. There is a nice garden, but there isn't any parking. In my neighborhood there are some good restaurants and there is a market next to my house. There is a park opposite the market. There aren't any museums, but there are a lot of cafés. See you soon!
+S There are two bedrooms in the apartment.
+S There is a lot of noise on Saturdays.
+S There are some cafés in the next street.
+
+@ w03d7
+# Repaso y mini examen de la semana 3
+> Comprobar que usas bien there is, there are, a, an, some y any. Necesitas 70 % o más.
+## Hay | There is con una cosa o con incontables; there are con plurales. En la pregunta, is y are van primero.
+- There is some bread. = Hay pan.
+- There are two chairs. = Hay dos sillas.
+- Is there a bank near here? = ¿Hay un banco cerca?
+## Some y any | Some en afirmativas y al pedir u ofrecer. Any en negativas y preguntas.
+- We have some eggs. = Tenemos huevos.
+- There isn't any milk. = No hay leche.
+- Are there any shops? = ¿Hay tiendas?
+C There ___ three bedrooms. [is|are|have]2 Plural: are.
+C There ___ some water on the table. [is|are|has]1 Water es incontable: is.
+C ___ there any chairs? [Is|Do|Are]3 Plural: Are.
+C There isn't ___ sugar. [some|any|a]2 Negativo: any.
+C I have ___ orange. [a|an|any]2 Empieza con vocal: an.
+C I'd like ___ bread, please. [some|a|any]1 Al pedir: some.
+C The bank is ___ the park and the hotel. [next|opposite|between]3 Entre dos: between.
+C A ___ of water, please. [bottle|kilo|chair]1 Recipiente: bottle.
+C Is there a pharmacy? — Yes, ___. [it is|there's|there is]3 En la respuesta corta no se contrae.
+C The cat is ___ the bed. (debajo) [on|under|in]2 Debajo: under.
+F There ___ any eggs. (negativo) [aren't|are not] Plural negativo: aren't.
+F The pharmacy is next ___ the bank. [to] Next to.
+F There are a lot ___ cars. [of] A lot of.
+F ___ you like some tea? [Would] Para ofrecer: Would.
+F A cup ___ coffee, please. [of] Recipiente más of.
+O There is a park near my house. :: There is, la cosa y el lugar.
+O Are there any shops near here? :: Are there any y el plural.
+T No hay leche. [There isn't any milk.|There is no milk.] Negativo con any.
+T Hay dos baños en mi casa. [There are two bathrooms in my house.|In my house there are two bathrooms.] Plural: there are.
+T Quisiera un vaso de agua. [I'd like a glass of water.|I would like a glass of water.|I would like a glass of water, please.] I'd like y of.
+D There are two bathrooms in my house.
+D There isn't any milk in the fridge.
+D Is there a pharmacy near here?
+D I'd like a cup of tea, please.
+D The school is next to the park.
+P My sister has a small café in Barranco. There are six tables and there is a big window. There are some books and some plants. In the morning there is always fresh bread, and people drink coffee or orange juice. There isn't any meat because my sister doesn't eat meat. The café is opposite a school, so there are a lot of teachers at lunch time.
+Q How many tables are there? [Six.|Five.|Ten.]1
+Q What isn't there in the café? [Bread.|Meat.|Juice.]2
+Q Who goes there at lunch time? [Nurses.|Students.|Teachers.]3
+W 45 :: Sin mirar tus textos anteriores, describe tu casa y tu barrio. Incluye algo que hay, algo que no hay, una cantidad con some y dos lugares ubicados con next to, opposite o near. :: My house is small. There are two bedrooms and one bathroom. There is a table in the kitchen and there are some plants in the living room. There isn't a garden. In my neighborhood there is a park near my house. The bank is next to the market. There aren't any big shops, but there are some good cafés.
+S There are two bathrooms in my house.
+S Is there a pharmacy near here?
+S I'd like a glass of water, please.

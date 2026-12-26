@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aula B2 First</title>
+<meta name="description" content="Curso de inglés de A1 a B2 con sesiones diarias: vocabulario, gramática, dictados, escritura y habla.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1422" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aula B2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: a single working column (max 46rem) like a workbook page; header with four tabs.
+     The session is a stepper: one task on screen at a time. */
+  :root {
+    --bg: #F3F6FA;
+    --surface: #FFFFFF;
+    --ink: #15213A;
+    --muted: #57627A;
+    --line: #D8DFEA;
+    --accent: #1F4FD8;
+    --accent-soft: #E3EAFC;
+    --p1: #0B7F72;
+    --p2: #1F4FD8;
+    --p3: #7438BF;
+    --ok: #1B7A4B;
+    --ok-soft: #DDF3E6;
+    --bad: #B3261E;
+    --bad-soft: #FBE4E2;
+    --warn: #A2500A;
+    --warn-soft: #FBEBD6;
+    --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0E1422; --surface: #161E31; --ink: #E8ECF5; --muted: #9BA7BE; --line: #2B3650;
+      --accent: #86A8FF; --accent-soft: #1C2948; --p1: #44CDB9; --p2: #86A8FF; --p3: #BC98F7;
+      --ok: #5FD293; --ok-soft: #15331F; --bad: #FF8A80; --bad-soft: #3A1A18; --warn: #F3B566; --warn-soft: #3A2A12;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0E1422; --surface: #161E31; --ink: #E8ECF5; --muted: #9BA7BE; --line: #2B3650;
+    --accent: #86A8FF; --accent-soft: #1C2948; --p1: #44CDB9; --p2: #86A8FF; --p3: #BC98F7;
+    --ok: #5FD293; --ok-soft: #15331F; --bad: #FF8A80; --bad-soft: #3A1A18; --warn: #F3B566; --warn-soft: #3A2A12;
+    color-scheme: dark;
+  }
+
+  :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); -webkit-text-size-adjust: 100%; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; }
+  .app {
+    max-width: 46rem; margin-inline: auto; padding-block: 1.5rem 5rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: flex; flex-direction: column; gap: 1.5rem;
+  }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+  h1 { font-size: 1.6rem; font-weight: 700; }
+  h2 { font-size: 1.55rem; font-weight: 700; }
+  h3 { font-size: 1.15rem; font-weight: 700; }
+  p { margin: 0; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .eyebrow { font-size: .72rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+  .muted { color: var(--muted); }
+  .small { font-size: .9rem; }
+  .stack { display: flex; flex-direction: column; gap: 1rem; }
+  .stack-s { display: flex; flex-direction: column; gap: .5rem; }
+  .row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+  .grow { flex: 1 1 auto; min-width: 0; }
+  .en { font-weight: 600; }
+
+  /* Header and tabs */
+  .top { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: end; justify-content: space-between; }
+  .brand { display: flex; flex-direction: column; gap: .15rem; }
+  .tabs { display: flex; gap: .25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: .25rem; max-width: 100%; overflow-x: auto; }
+  .tabs a { padding: .45rem .8rem; border-radius: 7px; text-decoration: none; color: var(--muted); font-weight: 600; font-size: .92rem; white-space: nowrap; }
+  .tabs a[aria-current="page"] { background: var(--ink); color: var(--bg); }
+
+  /* Surfaces */
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+  .hero { border-color: var(--ink); }
+  .note { background: var(--accent-soft); border-radius: 10px; padding: .8rem 1rem; font-size: .93rem; }
+  .note-warn { background: var(--warn-soft); color: var(--ink); }
+
+  /* Buttons */
+  .btn { font: inherit; font-weight: 600; color: var(--bg); background: var(--accent); border: 1px solid var(--accent); border-radius: 9px; padding: .65rem 1.1rem; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; }
+  .btn:hover { filter: brightness(1.08); }
+  .btn:disabled { opacity: .45; cursor: default; filter: none; }
+  .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn-small { min-height: 2.5rem; padding: .35rem .8rem; font-size: .88rem; border-radius: 7px; }
+  .btn-audio { background: var(--surface); color: var(--accent); border-color: var(--accent); }
+  .btn-audio.is-playing { background: var(--accent); color: var(--bg); }
+
+  /* Dashboard */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .75rem; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: .8rem 1rem; display: flex; flex-direction: column; gap: .1rem; min-width: 0; }
+  .stat b { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .bars { display: flex; flex-direction: column; gap: .6rem; }
+  .bar-row { display: grid; grid-template-columns: 7rem 1fr 3rem; gap: .75rem; align-items: center; font-size: .93rem; }
+  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+  .bar-row span:last-child { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: .35rem; }
+  .day { font: inherit; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: .5rem .2rem; text-align: center; display: flex; flex-direction: column; gap: .1rem; min-width: 0; cursor: pointer; }
+  .day b { font-variant-numeric: tabular-nums; }
+  .day small { font-size: .68rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .day.is-done { background: var(--ok-soft); border-color: transparent; }
+  .day.is-done small { color: var(--ok); font-weight: 600; }
+  .day.is-now { border-color: var(--ink); border-width: 2px; }
+  .day:disabled { opacity: .5; cursor: default; }
+  .ruler { display: flex; flex-direction: column; gap: .4rem; }
+  .ruler-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+  .seg { padding: .45rem .3rem; min-width: 0; text-align: center; font-weight: 600; font-size: .82rem; }
+  .seg-1 { background: color-mix(in srgb, var(--p1) 16%, var(--surface)); color: var(--p1); border-radius: 6px 0 0 6px; }
+  .seg-2 { background: color-mix(in srgb, var(--p2) 16%, var(--surface)); color: var(--p2); }
+  .seg-3 { background: color-mix(in srgb, var(--p3) 16%, var(--surface)); color: var(--p3); }
+  .seg-4 { background: var(--ink); color: var(--bg); border-radius: 0 6px 6px 0; }
+  .ruler-bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .ruler-bar > i { display: block; height: 100%; background: var(--ok); border-radius: 3px; }
+  .ruler-ticks { display: flex; justify-content: space-between; font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  /* Session */
+  .session-head { display: flex; flex-direction: column; gap: .6rem; }
+  .steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; }
+  .steps i { height: 6px; background: var(--line); border-radius: 3px; }
+  .steps i.is-done { background: var(--ok); }
+  .steps i.is-now { background: var(--accent); }
+  .counter { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .prompt { font-size: 1.25rem; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+  .opts { display: flex; flex-direction: column; gap: .5rem; }
+  .opt { font: inherit; text-align: left; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 9px; padding: .7rem .9rem; cursor: pointer; }
+  .opt:hover:not(:disabled) { border-color: var(--accent); }
+  .opt:disabled { cursor: default; }
+  .opt.is-picked { border-color: var(--accent); background: var(--accent-soft); }
+  .opt.is-right { border-color: var(--ok); background: var(--ok-soft); font-weight: 600; }
+  .opt.is-wrong { border-color: var(--bad); background: var(--bad-soft); }
+  .field { font: inherit; font-size: 1.05rem; width: 100%; box-sizing: border-box; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 9px; padding: .7rem .9rem; }
+  .field:focus { border-color: var(--accent); outline: 2px solid var(--accent-soft); }
+  textarea.field { min-height: 9rem; resize: vertical; line-height: 1.5; }
+  .tokens { display: flex; flex-wrap: wrap; gap: .4rem; min-height: 2.6rem; }
+  .token { font: inherit; font-weight: 600; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .7rem; cursor: pointer; }
+  .answerline { border-bottom: 2px solid var(--line); padding-bottom: .5rem; }
+  .fb { border-radius: 10px; padding: .8rem 1rem; display: flex; flex-direction: column; gap: .3rem; }
+  .fb b { font-weight: 600; }
+  .fb-ok { background: var(--ok-soft); }
+  .fb-ok b { color: var(--ok); }
+  .fb-bad { background: var(--bad-soft); }
+  .fb-bad b { color: var(--bad); }
+  .diff span { padding: 0 .12rem; border-radius: 3px; }
+  .diff .miss { background: var(--bad-soft); color: var(--bad); font-weight: 600; text-decoration: underline; }
+  .pill { font-size: .68rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: .12rem .5rem; border-radius: 99px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+  .pill-ok { background: var(--ok-soft); color: var(--ok); }
+  .pill-warn { background: var(--warn-soft); color: var(--warn); }
+  .pill-ink { background: var(--ink); color: var(--bg); }
+  .explain { display: flex; flex-direction: column; gap: .6rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+  .explain:last-of-type { border-bottom: 0; padding-bottom: 0; }
+  .examples { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .45rem; }
+  .examples li { display: grid; grid-template-columns: auto 1fr; gap: .6rem; align-items: start; }
+  .examples .es { display: block; color: var(--muted); font-size: .92rem; }
+  .words { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; }
+  .words li { display: grid; grid-template-columns: auto 1fr; gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--line); align-items: start; }
+  .words li:first-child { border-top: 0; }
+  .words .ex { display: block; color: var(--muted); font-size: .92rem; }
+  .reading { white-space: pre-line; font-size: 1.05rem; line-height: 1.7; background: var(--bg); border-radius: 10px; padding: 1rem 1.1rem; }
+  .score { font-family: var(--font-display); font-size: 3rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  .errors { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .75rem; }
+  .errors li { display: flex; flex-direction: column; gap: .2rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+  .errors s { color: var(--bad); }
+  .errors ins { color: var(--ok); text-decoration: none; font-weight: 600; }
+  .spin { width: 1.1rem; height: 1.1rem; border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: spin 1s linear infinite; flex: none; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
+
+  /* Plan */
+  details.phase { border-top: 3px solid var(--phase); padding-top: .9rem; }
+  details.phase > summary { cursor: pointer; list-style: none; display: flex; flex-direction: column; gap: .25rem; }
+  details.phase > summary::-webkit-details-marker { display: none; }
+  .phase-1 { --phase: var(--p1); } .phase-2 { --phase: var(--p2); } .phase-3 { --phase: var(--p3); }
+  .phase-meta { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .88rem; color: var(--muted); }
+  .phase-meta b { color: var(--phase); }
+  .week { display: grid; grid-template-columns: 4.6rem 1fr; gap: .2rem .9rem; padding: .75rem 0; border-top: 1px solid var(--line); }
+  .week > * { min-width: 0; }
+  .week-num { font-weight: 600; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; }
+  .week-body { display: flex; flex-direction: column; gap: .2rem; }
+  .week-body .g { font-weight: 500; }
+  .week-body .v { color: var(--muted); font-size: .92rem; }
+  .week.is-now { background: var(--accent-soft); border-radius: 10px; border-top-color: transparent; padding-inline: .7rem; }
+  .week.is-now + .week { border-top-color: transparent; }
+
+  /* Guide */
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 28rem; font-size: .93rem; }
+  th, td { text-align: left; padding: .55rem .75rem .55rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  ul.bullets, ol.bullets { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: .4rem; }
+  .steps-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .55rem; }
+  .steps-list li { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; }
+
+  #toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); max-width: min(30rem, calc(100% - 32px)); background: var(--ink); color: var(--bg); padding: .7rem 1rem; border-radius: 10px; font-size: .92rem; z-index: 20; }
+  @media (max-width: 480px) {
+    .bar-row { grid-template-columns: 5.8rem 1fr 2.6rem; }
+    .day b { font-size: .78rem; white-space: nowrap; }
+    .day small { font-size: .62rem; }
+    .card { padding: 1rem; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <span class="eyebrow">Curso de inglés · de A1 a B2</span>
+      <h1>Aula B2 First</h1>
+    </div>
+    <nav class="tabs" aria-label="Secciones">
+      <a href="#hoy" data-tab="hoy">Hoy</a>
+      <a href="#plan" data-tab="plan">Plan</a>
+      <a href="#vocabulario" data-tab="vocabulario">Vocabulario</a>
+      <a href="#guia" data-tab="guia">Guía</a>
+    </nav>
+  </header>
+
+  <main id="view" class="stack"><div class="card"><div class="row"><span class="spin"></span><span>Cargando tu avance…</span></div></div></main>
+
+  <section id="guia" class="stack" hidden>
+    <div id="backup"></div>
+
+    <div class="card">
+      <h2>Cómo funciona</h2>
+      <p>Cada día tienes una sesión de unos 60 minutos. La aplicación elige la que toca, en orden, y guarda tu avance en este celular. Se avanza de semana cuando apruebas el mini examen del día 7 con 70 % o más.</p>
+      <ul class="steps-list">
+        <li><b>Vocabulario</b><span>Repasas las palabras que tocan hoy y aprendes las nuevas. Cada palabra vuelve a aparecer justo antes de que la olvides: al día siguiente, a los 2, 4, 8 y 16 días.</span></li>
+        <li><b>Lección</b><span>La explicación del tema en español, con ejemplos que puedes escuchar.</span></li>
+        <li><b>Práctica</b><span>Ejercicios de gramática que se corrigen al momento. Los que falles se repiten al final.</span></li>
+        <li><b>Escucha</b><span>Dictados y un audio con preguntas. Entrenan el oído y la ortografía al mismo tiempo.</span></li>
+        <li><b>Escritura</b><span>Escribes un texto, la aplicación marca los errores más comunes y luego lo comparas con un modelo. No lleva nota.</span></li>
+        <li><b>Habla</b><span>Lees oraciones en voz alta. Si tu celular lo permite, la aplicación comprueba si se te entiende. Para eso necesita internet, y el reconocimiento de voz lo hace el servicio de tu navegador.</span></li>
+      </ul>
+      <p class="muted small">Las semanas nuevas aparecen solas cuando se publican. Abre la aplicación con internet de vez en cuando para recibirlas; lo demás funciona sin conexión.</p>
+    </div>
+
+    <div class="card">
+      <h2>El examen B2 First</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Prueba</th><th>Duración</th><th>Contenido</th><th>Peso</th></tr></thead>
+          <tbody>
+            <tr><td>Reading and Use of English</td><td class="num">1 h 15 min</td><td>7 partes: lectura, gramática y vocabulario</td><td class="num">40 %</td></tr>
+            <tr><td>Writing</td><td class="num">1 h 20 min</td><td>2 textos: un ensayo y otro a elegir</td><td class="num">20 %</td></tr>
+            <tr><td>Listening</td><td class="num">unos 40 min</td><td>4 partes; cada audio se oye dos veces</td><td class="num">20 %</td></tr>
+            <tr><td>Speaking</td><td class="num">14 min</td><td>4 partes, en pareja y frente a examinadores</td><td class="num">20 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small">Se aprueba con 160 puntos o más en la escala Cambridge. El certificado no vence. La inscripción se hace en un centro autorizado unos dos meses antes, hacia la semana 60. Esta aplicación es un curso independiente, sin relación con Cambridge.</p>
+    </div>
+
+    <div class="card">
+      <h2>Qué cubre la aplicación y qué no</h2>
+      <ul class="bullets">
+        <li>Cubre gramática, vocabulario, ortografía, comprensión de audios, lectura y escritura guiada.</li>
+        <li>Los audios usan la voz en inglés de tu celular, que es sintética. Desde la fase 2 conviene sumar audios reales, como los exámenes de muestra de <a href="https://www.cambridgeenglish.org" target="_blank" rel="noopener">cambridgeenglish.org</a> y <a href="https://www.bbc.co.uk/learningenglish" target="_blank" rel="noopener">BBC Learning English</a>.</li>
+        <li>El examen oral se rinde conversando con otra persona. Desde la fase 2 conviene practicar conversación una vez por semana con un profesor o un compañero.</li>
+        <li>La revisión de escritura reconoce errores frecuentes, no todos. Si puedes, pide a alguien que lea tus textos de vez en cuando.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
