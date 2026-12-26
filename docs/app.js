@@ -787,7 +787,7 @@
     }
     file.addEventListener("change", function () {
       var f = file.files[0]; if (!f) return;
-      f.text().then(function (t) {
+      new Promise(function (ok, no) { var r = new FileReader(); r.onload = function () { ok(r.result); }; r.onerror = no; r.readAsText(f); }).then(function (t) {
         var o = JSON.parse(t); if (!o || o.aula !== 1 || !o.docs || !o.docs["app/state"]) throw 0;
         var n = Object.keys(fixState(o.docs["app/state"]).done).length; ask.textContent = "";
         append(ask, [h("p", { text: "El respaldo tiene " + n + (n === 1 ? " sesión completada" : " sesiones completadas") + ". Reemplazará el avance de este celular, que tiene " + doneCount() + "." }),

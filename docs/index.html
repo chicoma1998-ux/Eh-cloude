@@ -214,6 +214,17 @@
     .day small { font-size: .62rem; }
     .card { padding: 1rem; }
   }
+  /* Celulares con un navegador anterior a 2021: sin separación entre bloques flexibles ni márgenes lógicos */
+  @supports not (aspect-ratio: 1) {
+    .app, .stack, .stack-s, .brand, .card, .stat, .bars, .day, .ruler, .session-head, .opts, .fb, .explain, .examples, .errors, .errors li, details.phase > summary, .week-num, .week-body, ul.bullets, ol.bullets, .steps-list { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }
+    .app { margin-left: auto; margin-right: auto; padding: 1.5rem 16px 5rem; }
+    .row > *, .tokens > * { margin: 0 .5rem .5rem 0; }
+    .top > * { margin-bottom: .5rem; }
+    .phase-meta > * { margin-right: 1rem; }
+    .week.is-now { padding-left: .7rem; padding-right: .7rem; }
+    .week-num { justify-items: start; }
+    #toast { max-width: 90%; }
+  }
 </style>
 </head>
 <body>

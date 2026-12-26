@@ -8,6 +8,8 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
@@ -90,6 +92,7 @@ public class MainActivity extends Activity {
 
   void js(final String fn, final String... args) {
     runOnUiThread(new Runnable() { @Override public void run() {
+      if (isDestroyed()) return;
       StringBuilder b = new StringBuilder("window.AulaPuente&&AulaPuente." + fn + "(");
       for (int i = 0; i < args.length; i++) b.append(i > 0 ? "," : "").append(args[i] == null ? "null" : JSONObject.quote(args[i]));
       web.evaluateJavascript(b.append(")").toString(), null);
@@ -153,20 +156,26 @@ public class MainActivity extends Activity {
 
   // ---------- voz
   void startVoice() {
-    tts = new TextToSpeech(this, new TextToSpeech.OnInitListener() { @Override public void onInit(int status) {
-      int state = -1;
-      if (status == TextToSpeech.SUCCESS) for (Locale l : new Locale[] { Locale.US, Locale.UK, Locale.ENGLISH }) {
-        if (tts.setLanguage(l) >= TextToSpeech.LANG_AVAILABLE) { state = 1; break; }
-      }
-      tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
-        @Override public void onStart(String id) { }
-        @Override public void onDone(String id) { js("spoken", id, null); }
-        @Override public void onError(String id) { js("spoken", id, "synthesis-failed"); }
-      });
-      List<String[]> now;
-      synchronized (waiting) { ttsState = state; now = new ArrayList<String[]>(waiting); waiting.clear(); }
-      for (String[] u : now) speakNow(u);
+    // Sin motor de voz, Android avisa antes de que exista el objeto: por eso la respuesta se atiende después.
+    final Handler later = new Handler(Looper.getMainLooper());
+    tts = new TextToSpeech(this, new TextToSpeech.OnInitListener() { @Override public void onInit(final int status) {
+      later.post(new Runnable() { @Override public void run() { voiceReady(status); } });
     } });
+  }
+
+  void voiceReady(int status) {
+    int state = -1;
+    if (status == TextToSpeech.SUCCESS) for (Locale l : new Locale[] { Locale.US, Locale.UK, Locale.ENGLISH }) {
+      if (tts.setLanguage(l) >= TextToSpeech.LANG_AVAILABLE) { state = 1; break; }
+    }
+    tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+      @Override public void onStart(String id) { }
+      @Override public void onDone(String id) { js("spoken", id, null); }
+      @Override public void onError(String id) { js("spoken", id, "synthesis-failed"); }
+    });
+    List<String[]> now;
+    synchronized (waiting) { ttsState = state; now = new ArrayList<String[]>(waiting); waiting.clear(); }
+    for (String[] u : now) speakNow(u);
   }
 
   void speakNow(String[] u) {
