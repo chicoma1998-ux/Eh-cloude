@@ -17,6 +17,7 @@ import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.view.View;
 import android.webkit.JavascriptInterface;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -44,6 +45,7 @@ public class MainActivity extends Activity {
 
   WebView web;
   TextToSpeech tts;
+  int pageLosses = 0;
   int ttsState = 0; // 0 cargando, 1 lista, -1 sin voz en inglés
   final List<String[]> waiting = new ArrayList<String[]>();
   SpeechRecognizer ear;
@@ -52,6 +54,11 @@ public class MainActivity extends Activity {
 
   @Override protected void onCreate(Bundle state) {
     super.onCreate(state);
+    openPage(state);
+    startVoice();
+  }
+
+  void openPage(Bundle state) {
     web = new WebView(this);
     web.setBackgroundColor(getResources().getColor(R.color.fondo));
     if (getResources().getBoolean(R.bool.claro)) {
@@ -68,7 +75,6 @@ public class MainActivity extends Activity {
     web.setWebChromeClient(new Files());
     web.addJavascriptInterface(new Bridge(), "AulaAndroid");
     setContentView(web);
-    startVoice();
     if (state == null || web.restoreState(state) == null) web.loadUrl("https://" + HOST + "/index.html");
   }
 
@@ -103,6 +109,16 @@ public class MainActivity extends Activity {
 
   // ---------- páginas
   class Pages extends WebViewClient {
+    // Con poca memoria, Android puede cerrar el proceso que dibuja la página. Se abre otra: el avance ya está guardado.
+    // Sin @Override porque el método existe desde Android 8 y se compila con android-23.
+    public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) {
+      if (v != web) return true;
+      if (++pageLosses > 5) return false;
+      if (tts != null) tts.stop();
+      openPage(null);
+      v.destroy();
+      return true;
+    }
     @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
       Uri u = r.getUrl();
       if (!HOST.equals(u.getHost())) return null;
