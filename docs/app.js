@@ -4,6 +4,8 @@
   "use strict";
   var D = window.AULA_DATA;
   var NW = D.WEEKS.length;
+  var ANDROID = window.AulaAndroid || null; // solo existe en la aplicación instalada con el APK (ver android/)
+  var NEWS = ANDROID ? "Las semanas nuevas llegan con una versión nueva de la aplicación: se instala encima de esta y tu avance se conserva." : "Las semanas nuevas aparecen solas cuando se publican. Abre la aplicación con internet de vez en cuando para recibirlas; lo demás funciona sin conexión.";
   var STEPS = [["vocab", "Vocabulario"], ["lesson", "Lección"], ["practice", "Práctica"], ["listen", "Escucha"], ["write", "Escritura"], ["speak", "Habla"]];
   var BOX_DAYS = [0, 1, 2, 4, 8, 16, 30];
   var S = { state: null, vocab: {}, lessons: {}, loaded: false };
@@ -750,17 +752,18 @@
   }
   function missingCard(w) {
     return h("div", { class: "card hero" }, h("h2", { text: "La semana " + w + " todavía no está lista" }),
-      h("p", { text: "Por ahora la aplicación tiene las semanas 1 a " + D.READY + ". Las siguientes aparecerán solas cuando se publiquen: solo abre la aplicación con internet." }),
+      h("p", { text: "Por ahora la aplicación tiene las semanas 1 a " + D.READY + ". " + NEWS }),
       h("p", { class: "muted", text: "Mientras tanto, repasa tu vocabulario todos los días y repite desde el Plan las sesiones con menos de 80 %." }),
       h("div", { class: "row" }, h("a", { class: "btn", href: "#vocabulario", text: "Repasar vocabulario" }), h("a", { class: "btn btn-ghost", href: "#plan", text: "Ver el plan" })));
   }
-  function installed() { return window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches); }
+  function installed() { return !!ANDROID || window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches); }
   function installCard() {
     var st = S.state; if (installed() || st.web) return null;
     var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
     var skip = h("button", { type: "button", class: "btn btn-ghost", text: "Usarla en el navegador", onclick: function () { st.web = true; saveState(); render(); } });
     return h("div", { class: "card hero" }, h("h2", { text: "Ponla en tu celular" }),
       h("p", { text: "Así tendrás su ícono junto a tus otras aplicaciones y podrás estudiar sin internet. Hazlo antes de empezar y ábrela siempre desde ese ícono: ahí se guarda tu avance." }),
+      ios ? h("p", { class: "muted small", text: "Sin el ícono, Safari puede borrar tu avance si pasas 7 días sin entrar." }) : null,
       ios ? h("ol", { class: "bullets" }, h("li", { text: "Abre esta página en Safari." }), h("li", { text: "Toca el botón Compartir (el cuadrado con una flecha hacia arriba)." }), h("li", { text: "Elige «Agregar a inicio» y luego «Agregar»." }))
         : ui.prompt ? null : h("ol", { class: "bullets" }, h("li", { text: "Abre esta página en Chrome." }), h("li", { text: "Toca el menú de los tres puntos, arriba a la derecha." }), h("li", { text: "Elige «Agregar a la pantalla principal» o «Instalar aplicación»." })),
       h("div", { class: "row" }, ui.prompt ? h("button", { type: "button", class: "btn", text: "Instalar", onclick: function () { var p = ui.prompt; ui.prompt = null; p.prompt(); p.userChoice.then(render, render); } }) : null, skip));
@@ -775,7 +778,9 @@
   function backupCard() {
     var file = h("input", { type: "file", id: "restore", accept: ".txt,text/plain", hidden: true }), ask = h("div", { class: "stack-s" });
     function save() {
-      var name = "respaldo-aula-b2-" + today() + ".txt", blob = new File([JSON.stringify({ aula: 1, docs: Store.dump() })], name, { type: "text/plain" });
+      var name = "respaldo-aula-b2-" + today() + ".txt", text = JSON.stringify({ aula: 1, docs: Store.dump() });
+      if (ANDROID) return ANDROID.save(name, text);
+      var blob = new File([text], name, { type: "text/plain" });
       if (navigator.canShare && navigator.canShare({ files: [blob] })) return navigator.share({ files: [blob], title: name }).catch(noop);
       var a = h("a", { href: URL.createObjectURL(blob), download: name }); document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000); toast("Respaldo guardado en tus descargas.");
@@ -791,7 +796,7 @@
       }).catch(function () { file.value = ""; toast("Ese archivo no es un respaldo de esta aplicación."); });
     });
     return h("div", { class: "card" }, h("h2", { text: "Tu avance" }),
-      h("p", { text: "Tu avance se guarda solo en este celular y nadie más lo ve. Si cambias de celular o borras los datos del navegador, lo recuperas con un respaldo. Conviene guardar uno cada semana, por ejemplo en tu correo o en tu chat contigo." }),
+      h("p", { text: "Tu avance se guarda en este celular y nadie más lo ve. Si cambias de celular o borras los datos de la aplicación, lo recuperas con un respaldo. Conviene guardar uno cada semana, por ejemplo en tu correo o en tu chat contigo." }),
       h("div", { class: "row" }, h("button", { type: "button", class: "btn", text: "Guardar un respaldo", onclick: save }), h("button", { type: "button", class: "btn btn-ghost", text: "Recuperar un respaldo", onclick: function () { file.click(); } })), file, ask);
   }
   function renderHome(root) {
@@ -896,7 +901,8 @@
   window.addEventListener("appinstalled", function () { ui.prompt = null; toast("Lista. Ábrela desde su ícono para empezar."); });
   document.addEventListener("visibilitychange", function () { if (document.hidden) Voice.stop(); });
   if (Voice.ok()) window.speechSynthesis.getVoices();
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(noop);
+  if (!ANDROID && "serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(noop);
+  document.getElementById("nuevas").textContent = NEWS;
   load(); render();
   var cur = currentId();
   if (cur) getWeek(parseId(cur).w).then(function () { if (!ui.session && !ui.busy && route() === "hoy") render(); }, noop);

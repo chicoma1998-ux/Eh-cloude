@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="nombre">Aula B2</string>
+  <string name="respaldo_ok">Respaldo guardado.</string>
+  <string name="respaldo_mal">No se pudo guardar el respaldo. Inténtalo de nuevo.</string>
+  <string name="sin_archivos">Este celular no tiene una aplicación para elegir archivos.</string>
+  <color name="fondo">#F3F6FA</color>
+  <color name="azul">#1F4FD8</color>
+  <bool name="claro">true</bool>
+  <style name="Tema" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@color/fondo</item>
+    <item name="android:statusBarColor">@color/fondo</item>
+    <item name="android:navigationBarColor">@color/fondo</item>
+    <item name="android:colorAccent">@color/azul</item>
+  </style>
+</resources>

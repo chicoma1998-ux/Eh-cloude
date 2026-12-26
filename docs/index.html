@@ -14,8 +14,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icono-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icono-180.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600&display=swap">
 <style>
+  @font-face { font-family: "Bricolage Grotesque"; src: url(fuentes/bricolage-grotesque.woff2) format("woff2"); font-weight: 500 700; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url(fuentes/inter.woff2) format("woff2"); font-weight: 400 600; font-display: swap; }
   /* Layout: a single working column (max 46rem) like a workbook page; header with four tabs.
      The session is a stepper: one task on screen at a time. */
   :root {
@@ -246,7 +247,7 @@
         <li><b>Escritura</b><span>Escribes un texto, la aplicación marca los errores más comunes y luego lo comparas con un modelo. No lleva nota.</span></li>
         <li><b>Habla</b><span>Lees oraciones en voz alta. Si tu celular lo permite, la aplicación comprueba si se te entiende. Para eso necesita internet, y el reconocimiento de voz lo hace el servicio de tu navegador.</span></li>
       </ul>
-      <p class="muted small">Las semanas nuevas aparecen solas cuando se publican. Abre la aplicación con internet de vez en cuando para recibirlas; lo demás funciona sin conexión.</p>
+      <p class="muted small" id="nuevas">Las semanas nuevas aparecen solas cuando se publican. Abre la aplicación con internet de vez en cuando para recibirlas; lo demás funciona sin conexión.</p>
     </div>
 
     <div class="card">
