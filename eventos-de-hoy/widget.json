@@ -1,0 +1,47 @@
+{
+ "skill": "97be1c24.87090d2b",
+ "harness": "1.1",
+ "name": "Eventos de hoy",
+ "prompt": "Un widget para la pantalla de bloqueo y la pantalla de inicio de mi iPhone que muestre mis próximos eventos de hoy de mi Google Calendar, con la hora y el título de cada uno, y cuánto falta para el siguiente. Que se vea limpio y fácil de leer de un vistazo.",
+ "look": {
+  "level": 3,
+  "style": "Sun path",
+  "idea": "How long until my next event today",
+  "hero": "Live countdown under the path of the sun",
+  "archetype": "arc",
+  "palette": "light yellow, dark ink, orange sun",
+  "type": "default, countdown 34, rows 15"
+ },
+ "hosts": [
+  "www.google.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Calendar",
+  "tools": [
+   "list_events"
+  ],
+  "reads": [
+   "list_events"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "cuánto falta para el siguiente",
+   "every": "second"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  }
+ ]
+}
