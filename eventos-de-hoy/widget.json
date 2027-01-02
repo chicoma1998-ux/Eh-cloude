@@ -1,8 +1,8 @@
 {
- "skill": "97be1c24.87090d2b",
+ "skill": "97be1c24.846e9dbb",
  "harness": "1.1",
  "name": "Eventos de hoy",
- "prompt": "Un widget para la pantalla de bloqueo y la pantalla de inicio de mi iPhone que muestre mis próximos eventos de hoy de mi Google Calendar, con la hora y el título de cada uno, y cuánto falta para el siguiente. Que se vea limpio y fácil de leer de un vistazo.",
+ "prompt": "Un widget para la pantalla de bloqueo y la pantalla de inicio de mi iPhone que muestre mis próximos eventos de hoy de mi Google Calendar, con la hora y el título de cada uno, y cuánto falta para el siguiente. Que se vea limpio y fácil de leer de un vistazo. También agrega los recordatorios y pendientes del día, que están en el mismo Google Calendar: los que empiezan con \"Pendiente:\" o \"Recordatorio:\", o están marcados como Disponible, en su propia sección, con una casilla para tacharlos que solo cambia el widget.",
  "look": {
   "level": 3,
   "style": "Sun path",
